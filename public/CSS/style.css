@@ -1,0 +1,36 @@
+:root {
+    --black: #000;
+    --white: #fff;
+    --navy: #001f3f;
+    --deep-navy: #001a33;
+    --gold: #FFD700;    
+    --dark-gold: #B8860B;
+    --off-white: #f8f8f8;
+    
+}
+ * {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--off-white);
+    color: var(--text-dark);
+}
+
+.site-header {
+    background-color: var(--navy);
+    border-bottom: 4px solid var(--gold);
+}
+
+.main-nav a {
+    color: var(--white);
+}
+
+.request-button {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+.request-button:hover {
+    background-color: var(--dark-gold);
+}
